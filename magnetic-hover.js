@@ -3,6 +3,7 @@
 var MAGNETIC_SELECTORS = [
 	'.wp-element-button',
 	'input[type="submit"]',
+	'button[type="submit"]',
 	'.magnetic-hover',
 	'button.wp-block-button__link'
 ] // Change selectors as needed
